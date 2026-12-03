@@ -4,11 +4,19 @@
 Build-time only. Reads entry.png (rendered by render_3dec.py), base64-encodes
 it into main.py, and records its sha256 so main.py can verify the embedded
 bytes at run time. The generated main.py is stdlib-only and network-free.
+
+Round 2 revision (3 Dec 2026, midday WIB): after writing main.py, this
+generator re-reads the file it just wrote, extracts the EXPECTED_SHA256 it
+recorded, and checks it against the sha256 of entry.png — so a bad embed
+can never ship silently. It also asserts the embedded base64 decodes back
+to exactly the entry.png bytes. The main.py it writes is the round-2
+revision of the entry (entry.png now carries the "Revised" / "rev. 2" marks).
 """
 
 import base64
 import hashlib
 import os
+import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PNG_PATH = os.path.join(HERE, "entry.png")
@@ -173,6 +181,16 @@ def main():
     with open(OUT_PATH, "w") as f:
         f.write(TEMPLATE.format(b64=b64, sha256=sha))
     print("wrote", OUT_PATH, "sha256", sha, "png bytes", len(png))
+    # Round 2 self-check: re-read the file just written and verify the
+    # recorded EXPECTED_SHA256 and the embedded base64 round-trip exactly.
+    with open(OUT_PATH) as f:
+        written = f.read()
+    m = re.search(r'EXPECTED_SHA256 = "([0-9a-f]{64})"', written)
+    assert m and m.group(1) == sha, "EXPECTED_SHA256 mismatch in main.py"
+    m2 = re.search(r'IMAGE_B64 = "([A-Za-z0-9+/=]+)"', written)
+    assert m2 and base64.b64decode(m2.group(1)) == png, \
+        "embedded base64 does not round-trip to entry.png"
+    print("verified: EXPECTED_SHA256 and base64 round-trip match entry.png")
 
 
 if __name__ == "__main__":

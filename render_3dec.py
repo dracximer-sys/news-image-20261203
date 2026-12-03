@@ -5,6 +5,12 @@ Build-time only. Uses Pillow, reads the three photos in photos/ in place,
 and writes entry.png next to this script. Deterministic: two runs produce
 byte-identical output. Data comes from research/berita-3des.md (43 stories,
 all verified against Reuters/BBC/AP/CNN/Le Monde/WSJ and primary sources).
+
+Round 2 revision (3 Dec 2026, midday WIB): the masthead subtitle carries a
+"Revised" mark and the ticker footer carries "rev. 2", so the revised image
+is visibly distinct from round 1. The Kim card deck was updated separately
+("heads home 3 Dec") and the ticker gained "KIM HEADS HOME" — see the two
+follow-up edits after this rewrite.
 """
 
 import os
@@ -109,7 +115,7 @@ TOP = [
     {"num": 3, "kicker": "BEIJING",
      "head": "Kim gets red carpet in Beijing on first state visit",
      "dek": "21-gun salute, two-hour talks with Xi; first by a N. Korean "
-            "leader since 1982; no nuclear mention.",
+            "leader since 1982; heads home 3 Dec.",
      "photo": "beijing.jpg"},
     {"num": 4, "kicker": "SPAIN",
      "head": "Spain turns right: PP 132, Vox 52 \u2014 S\u00e1nchez out after 8 years",
@@ -310,7 +316,7 @@ def build():
     draw.rounded_rectangle([lx, 16, x1, 42], radius=13, fill=RED)
     draw.text((lx + 12, 20), live, font=SANS_B(14), fill=WHITE)
     draw.text((x0 + 42, 56),
-              "Thursday, 3 December 2026  \u2022  43 stories from every region  \u2022  One image",
+              "Thursday, 3 December 2026  \u2022  43 stories from every region  \u2022  One image  \u2022  Revised",
               font=SANS(13), fill=SKY)
 
     # BREAKING bar
@@ -416,11 +422,11 @@ def build():
     draw.rectangle([0, 972, 110, 1024], fill=RED)
     draw.text((14, 986), "\u25cf LIVE", font=SANS_B(15), fill=WHITE)
     draw.text((122, 984), "BUFFETT DEAD AT 96  \u2022  KYIV POUNDED, 25 KILLED  "
-              "\u2022  SPAIN: PP 132, VOX 52",
+              "\u2022  SPAIN: PP 132, VOX 52  \u2022  KIM HEADS HOME",
               font=SANS_B(12), fill=WHITE)
     draw.text((122, 1004),
               "Built by @drac-ximer for make.fun bounty news-image-20261203  \u2022  "
-              "Photos: Wikimedia Commons (free licence)  \u2022  43 stories",
+              "Photos: Wikimedia Commons (free licence)  \u2022  43 stories  \u2022  rev. 2",
               font=SANS(10), fill=SKY)
 
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "entry.png")

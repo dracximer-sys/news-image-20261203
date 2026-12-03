@@ -3,8 +3,9 @@
 Bounty: "Sum up 3 December's world news in one image" (slug `news-image-20261203`,
 $100, 50 tempat, entries close 2026-12-05T00:00:00Z = 5 Des 07:00 WIB).
 Entry: @drac-ximer, repo dracximer-sys/news-image-20261203.
-Riset dibuat 3 Des 2026 pagi WIB (02:20–02:30 UTC) — jadi berita 3 Des yang
-sudah terbit + perkembangan akhir 1–2 Des yang mendominasi liputan 3 Des.
+Riset dibuat 3 Des 2026 pagi WIB (02:20–02:30 UTC), direvisi ronde 2 pukul
+11:30 WIB (04:30 UTC) dengan perkembangan pagi 3 Des — lihat bagian
+"Update 11:30 WIB" di bawah.
 Sumber utama: Reuters World News Summary (via Devdiscourse, 3 Des 05:26 IST),
 BBC/Reuters/AP/CNN/Le Monde/WSJ, dan pencarian berita bertarget.
 **43 cerita di halaman; ~55 cerita terverifikasi di bawah.**
@@ -12,6 +13,30 @@ BBC/Reuters/AP/CNN/Le Monde/WSJ, dan pencarian berita bertarget.
 Aturan jurnalisme (Harun, 19 Nov): foto nyata saja — TIDAK ADA gambar hasil
 generate AI di entri ini. Foto hanya dari Wikimedia Commons, berlisensi bebas,
 sudah diverifikasi ada lewat Commons API. Bukan foto wire (AP/Reuters/AFP/Getty).
+
+## Update 11:30 WIB (3 Des, ~04:30 UTC) — ronde 2
+
+Dicek lewat pencarian berita pagi 3 Des. **Tidak ada berita yang mengubah
+top 5.** Perkembangan yang dicatat:
+
+- **Kim pulang ke Pyongyang (3 Des):** setelah kunjungan kenegaraan dua hari,
+  Kim naik kereta lapis baja dari Tianjin; Xi dan Kim sepakat memperdalam
+  kerja sama dan "membela kedaulatan bersama" (Yonhap via Spyglass/CuriousCats).
+  Dek kartu 3 diperbarui: "heads home 3 Dec".
+- **Ketua komite Nobel Perdamaian diganti (3 Des, 03:21 UTC):** Partai Buruh
+  Norwegia mencopot Jørgen Watne Frydnes, diganti Sturla Stålsett, tanpa
+  penjelasan, beberapa hari sebelum upacara. Ini perkembangan cerita #39.
+- **Tanker LNG MT Glasgow kena proyektil di Selat Hormuz (3 Des):** seluruh
+  awak selamat (menteri India). Ditambahkan ke cerita terverifikasi lain.
+- **Badai California Selatan (3 Des):** sedikitnya 1 tewas, jalan amblas,
+  jalan tol banjir; Gubernur Newsom menyatakan darurat di LA dan Ventura.
+  Ditambahkan ke cerita terverifikasi lain.
+- **Chelsea 2-1 Crystal Palace (2 Des malam):** dua gol di injury time lewat
+  Colwill dan Estêvão — mengonfirmasi cerita #12 ("late, late goals").
+- **Salesforce anjlok >11% after-hours (2 Des malam):** panduan Q4 di bawah
+  ekspektasi; Dow futures ikut turun. Ditambahkan ke cerita terverifikasi lain.
+- **Trump dilaporkan menimbang ganti Menhan Hegseth (3 Des, 03:45 UTC):**
+  laporan saja, satu-dua sumber, belum dikonfirmasi — TIDAK dipakai di halaman.
 
 ## 5 Cerita Utama
 
@@ -31,8 +56,8 @@ sudah diverifikasi ada lewat Commons API. Bukan foto wire (AP/Reuters/AFP/Getty)
    (Beijing, 1 Des) — tiba dengan kereta lapis baja (20 jam); salut 21 meriam,
    pembicaraan 2 jam dengan Xi di Great Hall of the People; pertama oleh
    pemimpin Korut sejak Kim Il-sung 1982; tidak ada penyebutan nuklir dalam
-   readout. Foto: Great Hall of the People (CC BY 4.0). Sumber: AP, CNN,
-   Reuters, CSIS, Le Monde.
+   readout; **Kim pulang 3 Des dengan kereta dari Tianjin**. Foto: Great Hall
+   of the People (CC BY 4.0). Sumber: AP, CNN, Reuters, CSIS, Le Monde, Yonhap.
 4. **Spanyol berbelok kanan: PP 132, Vox 52 — Sánchez tumbang setelah 8 tahun**
    (Madrid) — PP+Vox 184 kursi (186 dengan UPN), melewati ambang 176; PSOE 116;
    partisipasi ~80%; Feijóo akan jadi PM; Vox masuk pemerintahan nasional
@@ -122,6 +147,16 @@ sudah diverifikasi ada lewat Commons API. Bukan foto wire (AP/Reuters/AFP/Getty)
 - DR Congo larang semua ekspor kobalt (30 Nov); IPO kilang Dangote $2,05 miliar.
 - Senegal: persaingan Faye vs Sonko memanas; Youth Olympics di Dakar.
 - Komisi Eropa: Jetten & Macron jadi tuan rumah KTT inovasi di Paris.
+- Tanker LNG MT Glasgow kena proyektil tak dikenal di Selat Hormuz; seluruh
+  awak selamat (3 Des, menteri India).
+- Badai California Selatan: sedikitnya 1 tewas, jalan tol banjir; darurat
+  dinyatakan di Los Angeles dan Ventura (3 Des).
+- Salesforce anjlok >11% after-hours usai panduan Q4 meleset (2 Des malam).
+- El Niño 2026–27 pemecah rekor dikaitkan dengan perubahan iklim akibat
+  manusia (3 Des, studi baru).
+- Senat AS akan menanyai Menhan Dagang Lutnick soal ekspor chip Nvidia ke
+  China; Lutnick bilang "nothing to hide" dan menantang sidang publik
+  17 Des (3 Des, Spyglass/CuriousCats).
 
 ## DATE CHECK
 
@@ -139,6 +174,8 @@ satu sumber saja):**
 - Penyebab kematian Chameleone — belum dikonfirmasi resmi; tidak ditulis.
 - Angka korban Ukraina: ZMINA 25 tewas (2 Des) dipakai; angka 17 dari laporan
   Reuters awal hari yang sama sudah tertinggal — dipakai angka terbaru 25.
+- "Trump timbang ganti Menhan Hegseth" — laporan 3 Des pagi, belum
+  dikonfirmasi; tidak dipakai.
 
 **Cerita yang peristiwanya 29 Nov–1 Des tapi dilaporkan/diperbarui 3 Des (ditandai):**
 - #1 Buffett — wafat 1 Des; pengumuman & obituari mendominasi 2–3 Des.
@@ -147,7 +184,9 @@ satu sumber saja):**
 - #7 Chameleone — kolaps malam 1 Des, diumumkan dini hari 2 Des.
 - #8 Davis Cup — final 29 Nov malam di Bologna.
 - #22 Kapal Mauritania — tenggelam 1 Des; angka 224 dilaporkan 1–2 Des.
-- #3 Kim — tiba Beijing 1 Des; kunjungan berlanjut sampai Kamis 3 Des.
+- #3 Kim — tiba Beijing 1 Des; kunjungan berlanjut sampai Kamis 3 Des; Kim
+  pulang 3 Des.
+- #39 Nobel — Frydnes dicopot 3 Des, diganti Stålsett.
 
 ## Foto Commons (terverifikasi ada via Commons API, diunduh ke photos/)
 
