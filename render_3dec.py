@@ -137,7 +137,7 @@ PINS = [
     (-3.7, 40.4, "Spain turns right"),
     (-0.1, 51.5, "Caine dies at 93"),
     (32.6, 0.3, "Chameleone dies at 47"),
-    (34.5, 31.5, "Stabilisation force in"),
+    (34.5, 31.5, "Stabilisation force in Gaza"),
     (32.5, 15.6, "UAE quits Sudan Quad"),
     (-16.0, 18.1, "224 die off Mauritania"),
     (77.2, 28.6, "India: 850-seat bill"),
